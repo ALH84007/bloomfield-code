@@ -1,0 +1,7 @@
+lake,model,both,lo,hi,bind,sig
+tai,ignnk_c3,0.054,0.026,0.084,Sen3,True
+chao,ignnk_c3,0.234,0.2,0.274,Sen3,True
+hongze,ignnk_c3,0.286,0.268,0.326,Sen3,True
+tai,mmgn_c3,0.089,0.046,0.138,Sen3,True
+chao,mmgn_c3,0.041,-0.007,0.079,Sen3,False
+hongze,mmgn_c3,0.107,0.08,0.135,Sen3,True

@@ -1,0 +1,4 @@
+lake,train_rows,val_rows,test_rows,total_rows,independent_station_observations
+tai,43626,6328,6399,56353,21638
+chao,68123,10528,10592,89243,27051
+hongze,48260,7896,7944,64100,18329

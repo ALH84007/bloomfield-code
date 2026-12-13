@@ -1,0 +1,4 @@
+lake,unique_insitu_obs,obs_with_goci_scene_within_180min,goci_1x1_n_reproduced,goci_1x1_n_table13,s3_1x1_noqc_n_reproduced,s3_1x1_noqc_n_table13,s3_1x1_qc_n_reproduced,s3_1x1_qc_n_table13
+tai,21638,21638,824,824,3530,3530,2787,2787
+chao,27051,27051,1820,1820,4866,4866,3665,3665
+hongze,18329,18329,1434,1434,3587,3587,2581,2581

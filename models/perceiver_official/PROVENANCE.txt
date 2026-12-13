@@ -1,0 +1,1 @@
+"""Vendored from lucidrains/perceiver-pytorch (Perceiver IO, Jaegle et al. ICLR22). Unchanged."""

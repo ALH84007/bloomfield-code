@@ -1,0 +1,7 @@
+lake,p3_model,period,cut_beijing,unique_goci_scene_keys,n_goci_cache_keys,n_s3_date_cache_keys,n_s3_cache_with_valid_px,n_s3_cache_with_valid_station_px,n_s3_valid_with_acquisition_metadata,before_all_s3_acquisition_starts,before_at_least_one_s3_acquisition_start,before_all_s3_product_creation_times,station_px_valid_before_all_s3_acquisition_starts,actual_goci_or_s3_operational_release_timestamp
+tai,mmgn_c3,calibration,2024-09-27T13:15:30+08:00,650,650,396,311,227,311,88,88,311,65,missing
+tai,mmgn_c3,evaluation,2024-09-27T13:15:30+08:00,648,648,372,275,226,275,73,73,275,59,missing
+chao,mmgn_c3,calibration,2024-09-27T15:15:30+08:00,648,648,627,445,371,445,125,136,445,105,missing
+chao,mmgn_c3,evaluation,2024-09-27T15:15:30+08:00,647,647,620,453,383,453,127,140,453,106,missing
+hongze,mmgn_c3,calibration,2024-09-27T11:15:30+08:00,647,647,647,481,362,481,134,147,481,99,missing
+hongze,mmgn_c3,evaluation,2024-09-27T11:15:30+08:00,646,646,646,509,408,509,142,158,509,113,missing

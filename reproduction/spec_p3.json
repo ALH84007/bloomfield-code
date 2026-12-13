@@ -1,0 +1,32 @@
+{
+  "tai": {
+    "mmgn_c3": "predictions/original_on_fixed_test/tai/preds_mmgn_c3_s*.csv",
+    "mmgn_c1": "predictions/original_on_fixed_test/tai/preds_mmgn_c1_s*.csv",
+    "ignnk_c1": "predictions/original_on_fixed_test/tai/preds_ignnk_c1_s*.csv",
+    "ignnk_c3": "predictions/original_on_fixed_test/tai/preds_ignnk_c3_s*.csv",
+    "perceiver_c1": "predictions/original_on_fixed_test/tai/preds_perceiver_c1_s*.csv",
+    "perceiver_c4": "predictions/original_on_fixed_test/tai/preds_perceiver_c4_g0p50_s*.csv",
+    "idw_station_only": "predictions/p2_baselines/tai/preds_idwctx_c1_s1.csv",
+    "fusion_rk": "predictions/p2_baselines/tai/preds_fusionrk_c3_s1.csv"
+  },
+  "chao": {
+    "mmgn_c3": "predictions/p0_retrained/chao/preds_mmgn_c3_s*.csv",
+    "mmgn_c1": "predictions/p0_retrained/chao/preds_mmgn_c1_s*.csv",
+    "ignnk_c1": "predictions/p0_retrained/chao/preds_ignnk_c1_s*.csv",
+    "ignnk_c3": "predictions/p0_retrained/chao/preds_ignnk_c3_s*.csv",
+    "perceiver_c1[old]": "predictions/original_on_fixed_test/chao/preds_perceiver_c1_s*.csv",
+    "perceiver_c4[old]": "predictions/original_on_fixed_test/chao/preds_perceiver_c4_g0p50_s*.csv",
+    "idw_station_only": "predictions/p2_baselines/chao/preds_idwctx_c1_s1.csv",
+    "fusion_rk": "predictions/p2_baselines/chao/preds_fusionrk_c3_s1.csv"
+  },
+  "hongze": {
+    "mmgn_c3": "predictions/p0_retrained/hongze/preds_mmgn_c3_s*.csv",
+    "mmgn_c1": "predictions/p0_retrained/hongze/preds_mmgn_c1_s*.csv",
+    "ignnk_c1": "predictions/p0_retrained/hongze/preds_ignnk_c1_s*.csv",
+    "ignnk_c3": "predictions/p0_retrained/hongze/preds_ignnk_c3_s*.csv",
+    "perceiver_c1[old]": "predictions/original_on_fixed_test/hongze/preds_perceiver_c1_s*.csv",
+    "perceiver_c4[old]": "predictions/original_on_fixed_test/hongze/preds_perceiver_c4_g0p50_s*.csv",
+    "idw_station_only": "predictions/p2_baselines/hongze/preds_idwctx_c1_s1.csv",
+    "fusion_rk": "predictions/p2_baselines/hongze/preds_fusionrk_c3_s1.csv"
+  }
+}

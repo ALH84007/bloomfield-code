@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite BloomField using the author list and preferred citation below."
+title: "BloomField: Benchmarking Whole-Lake Chlorophyll-a Field Reconstruction from Trusted Stations and Biased Satellites"
+type: software
+version: "0.1.0"
+repository-code: "https://github.com/ALH84007/bloomfield-code"
+authors:
+  - family-names: Yu
+    given-names: Ke
+  - family-names: Shen
+    given-names: Yu
+  - family-names: Huang
+    given-names: Yuwei
+  - family-names: Li
+    given-names: Ziyue
+  - family-names: Zhang
+    given-names: Huan
+  - family-names: Qu
+    given-names: Shen
+preferred-citation:
+  type: conference-paper
+  title: "BloomField: Benchmarking Whole-Lake Chlorophyll-a Field Reconstruction from Trusted Stations and Biased Satellites"
+  collection-title: "AAAI Conference on Artificial Intelligence, AI for Social Impact"
+  year: 2027
+  authors:
+    - family-names: Yu
+      given-names: Ke
+    - family-names: Shen
+      given-names: Yu
+    - family-names: Huang
+      given-names: Yuwei
+    - family-names: Li
+      given-names: Ziyue
+    - family-names: Zhang
+      given-names: Huan
+    - family-names: Qu
+      given-names: Shen
