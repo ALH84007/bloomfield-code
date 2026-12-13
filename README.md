@@ -4,7 +4,7 @@
 
 Ke Yu, Yu Shen, Yuwei Huang, Ziyue Li, Huan Zhang, and Shen Qu · AAAI-27 AI for Social Impact, submission 858
 
-BloomField benchmarks scene-time chlorophyll-a (CHL) reconstruction on Lakes Tai, Chao, and Hongze. Sparse in-situ readings supply a concentration reference at monitored locations. GOCI-II and Sentinel-3 OLCI provide retrievals used as covariates and spatial proxies. The [companion data card](https://huggingface.co/datasets/ALH84001/bloomfield/blob/341902fd6e2ebace6b12c5e7ef97ce4d9cc177f4/README.md) describes the 2021–2024 benchmark and routes for acquiring authorized inputs. Citation metadata is in [CITATION.cff](CITATION.cff).
+BloomField benchmarks scene-time chlorophyll-a (CHL) reconstruction on Lakes Tai, Chao, and Hongze. Sparse in-situ readings supply a concentration reference at monitored locations. GOCI-II and Sentinel-3 OLCI provide retrievals used as covariates and spatial proxies. The [companion data card](https://huggingface.co/datasets/ALH84001/bloomfield/blob/0d4ebf2afea5d9c9adea98c08579681b43b5e03b/README.md) describes the 2021–2024 benchmark and routes for acquiring authorized inputs. Citation metadata is in [CITATION.cff](CITATION.cff).
 
 ## Install and inspect
 

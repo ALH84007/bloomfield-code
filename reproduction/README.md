@@ -2,7 +2,7 @@
 
 Frozen result files support numerical checks directly. Most original score calculations require permissioned predictions, station rows or saved fields. Model or threshold fitting is outside the sample check.
 
-Study inputs are resolved from `BLOOMFIELD_INPUT_ROOT` (default `inputs/`). Reproduction outputs go to `BLOOMFIELD_OUTPUT_ROOT` (default `runs/`). Both roots are relative to the code directory by default. Data layout, station fields, timing and mask semantics are in the [data card](https://huggingface.co/datasets/ALH84001/bloomfield/blob/341902fd6e2ebace6b12c5e7ef97ce4d9cc177f4/README.md).
+Study inputs are resolved from `BLOOMFIELD_INPUT_ROOT` (default `inputs/`). Reproduction outputs go to `BLOOMFIELD_OUTPUT_ROOT` (default `runs/`). Both roots are relative to the code directory by default. Data layout, station fields, timing and mask semantics are in the [data card](https://huggingface.co/datasets/ALH84001/bloomfield/blob/0d4ebf2afea5d9c9adea98c08579681b43b5e03b/README.md).
 
 | Paper or reply | Entry and frozen outputs | Input version, support and access |
 | --- | --- | --- |
